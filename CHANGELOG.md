@@ -2,6 +2,12 @@
 
 > - Spring Boot 3 maintenance (bug fixes, patches, and regular updates) continues on branch `release/springboot3`.
 
+## [21.0.0] - 2026-12-16
+
+### Dependencies
+- **ch.admin.bit.jeap:jeap-spring-boot-parent**: 42.7.0 → 43.0.0 (major)
+- **ch.admin.bit.jeap:jeap-bptestagent-api**: 11.3.0 → 11.4.0 (minor)
+
 ## [20.3.0] - 2026-12-13
 
 ### Dependencies
