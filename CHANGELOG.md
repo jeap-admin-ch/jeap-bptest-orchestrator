@@ -2,6 +2,11 @@
 
 > - Spring Boot 3 maintenance (bug fixes, patches, and regular updates) continues on branch `release/springboot3`.
 
+## [24.5.1] - 2026-12-31
+
+### Changed
+- Maven wrapper: use the script-only wrapper of maven-wrapper 3.4.0 without the `maven-wrapper.jar`
+
 ## [24.5.0] - 2026-12-30
 
 ### Dependencies
